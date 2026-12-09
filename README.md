@@ -14,7 +14,7 @@
 
 | 作品产出 | 链接 | 说明 |
 | :--- | :--- | :--- |
-| 🖥️ **在线交互原型** | **[点击直接体验 prototype.html](https://cqz-111.github.io/knowgo-travel-agent/prototype.html)** | 无需部署：可点击查看 7 步状态机、快速通道分工、6 屏界面原型与晚数算法 |
+| 🖥️ **在线交互原型** | **[点击直接体验 prototype.html](https://cqz-111.github.io/knowgo-travel-agent/)** | 无需部署：可点击查看 7 步状态机、快速通道分工、6 屏界面原型与晚数算法 |
 | 📄 **完整产品需求文档（PRD）** | **[在线阅读 PRD.md](https://github.com/cqz-111/knowgo-travel-agent/blob/main/docs/PRD.md)** ｜ **[PDF 版](https://cqz-111.github.io/knowgo-travel-agent/PRD.pdf)** | 含目标用户、五层指标体系、规则门禁、异常降级与待验证假设 |
 | 🔍 **竞品分析与用研方案** | **[阅读 competitive-analysis.md](https://github.com/cqz-111/knowgo-travel-agent/blob/main/docs/competitive-analysis.md)** | 对比通用聊天 AI、垂直预订 App 与 AI 原生旅行工具的差异与机会点 |
 | 💻 **完整源码与评测集** | **[knowgo-travel-agent](https://github.com/cqz-111/knowgo-travel-agent)** | FastAPI + LangGraph 1.0 + Next.js 16 + MCP 多源接入 + DeepEval 评测 |！！！！！！！！！可交互产品在此链接！！！！！！！！！
